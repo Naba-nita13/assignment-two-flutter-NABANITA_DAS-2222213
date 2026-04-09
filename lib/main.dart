@@ -318,7 +318,7 @@ class CardsPage extends StatelessWidget {
                     radius: 18,
                     backgroundColor: Color(0xFFE8EAFE),
                     child: Text(
-                      'F',
+                      'NP',
                       style: TextStyle(
                         color: Color(0xFF5C56F0),
                         fontWeight: FontWeight.w700,
@@ -396,7 +396,7 @@ class ProfilePage extends StatelessWidget {
                   radius: 44,
                   backgroundColor: Color(0xFF5C56F0),
                   child: Text(
-                    'MF',
+                    'NP',
                     style: TextStyle(
                       color: Colors.white,
                       fontSize: 30,
@@ -481,7 +481,7 @@ class AppHeader extends StatelessWidget {
           radius: 16,
           backgroundColor: Color(0xFF5C56F0),
           child: Text(
-            'F',
+            'NP',
             style: TextStyle(
               color: Colors.white,
               fontSize: 14,
